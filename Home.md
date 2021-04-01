@@ -5,7 +5,7 @@ This is the official wiki for the M5TC CMOS Basic Logic Board! This board featur
 
 ## Circuits Featured:
 1. [NOT Gate](https://github.com/umassamherstm5/M5TC-2021-CBLB/wiki/NOT-Gate)
-2. [NAND/AND Gate]
+2. [NAND/AND Gate](https://github.com/umassamherstm5/M5TC-2021-CBLB/wiki/NAND-&-AND-Gate)
 3. [NOR/OR Gate]
  
 
