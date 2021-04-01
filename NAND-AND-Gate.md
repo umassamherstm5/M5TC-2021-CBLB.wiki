@@ -1,0 +1,1 @@
+blurb about nand/and gate
