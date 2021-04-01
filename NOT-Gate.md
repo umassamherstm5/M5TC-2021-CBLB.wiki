@@ -1,0 +1,1 @@
+blurb about not gate
