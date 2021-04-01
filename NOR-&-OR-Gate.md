@@ -1,0 +1,1 @@
+blurb about nor/or gate
